@@ -24,4 +24,4 @@
 ![](https://github.com/nachatharit/Assignment-1/blob/main/image_jenkins/11.JPG)
 
 Step 9 :กดเลือก Manage Jenkins >> Manage Plugins จากนั้นค้นหา Robot Framework plugin แล้วกดติดตั้ง
-![](Step 11 :  กดเลือก Manage Jenkins >> Manage Plugins จากนั้นค้นหา Robot Framework plugin แล้วกดติดตั้ง)
+![](https://github.com/nachatharit/Assignment-1/blob/main/image_jenkins/12.JPG)
